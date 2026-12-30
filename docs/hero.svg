@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 420" role="img" aria-labelledby="title desc">
+  <title id="title">VetoWire</title>
+  <desc id="desc">VetoWire wordmark beside an isometric precision relay. Luminous cyan fibre traces enter a transparent cutaway panel and converge through a compact safety gate; a tiny scarlet switch marks the veto path, while a bright cyan output exits to the right.</desc>
+  <defs>
+    <linearGradient id="back" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101f2b"/><stop offset=".5" stop-color="#0b131d"/><stop offset="1" stop-color="#080d14"/></linearGradient>
+    <linearGradient id="metal" x2=".9" y2="1"><stop stop-color="#283b49"/><stop offset=".48" stop-color="#152432"/><stop offset="1" stop-color="#0d1721"/></linearGradient>
+    <linearGradient id="glass" x2="1" y2="1"><stop stop-color="#16313b" stop-opacity=".78"/><stop offset=".6" stop-color="#0b202a" stop-opacity=".5"/><stop offset="1" stop-color="#173a45" stop-opacity=".65"/></linearGradient>
+    <linearGradient id="fiber" x2="1"><stop stop-color="#4be6eb" stop-opacity=".25"/><stop offset=".55" stop-color="#62e7f0"/><stop offset="1" stop-color="#9bc9ff"/></linearGradient>
+    <filter id="aura" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="8" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="22"/></filter>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse" patternTransform="skewY(-28) scale(1 .7)"><path d="M34 0H0V34" fill="none" stroke="#254052" stroke-width=".7" opacity=".3"/></pattern>
+    <style>text{font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}.wire{fill:none;stroke:url(#fiber);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.thin{fill:none;stroke:#5b8190;stroke-width:1.2;opacity:.75}.pin{fill:#60e2e8}.etch{fill:#9ab0b8;font-size:8px;letter-spacing:1.2px}</style>
+  </defs>
+  <rect width="1440" height="420" rx="24" fill="url(#back)"/>
+  <rect width="1440" height="420" rx="24" fill="url(#grid)" opacity=".36"/>
+  <ellipse cx="1020" cy="220" rx="310" ry="155" fill="#25b9c8" opacity=".1" filter="url(#soft)"/>
+  <path d="M48 34H1392M48 386H1392" stroke="#263a47" opacity=".7"/>
+  <!-- Brand left: deliberately spacious, no subtitle -->
+  <text x="66" y="247" font-size="93" font-weight="780" letter-spacing="-3"><tspan fill="#f4f7f5">Veto</tspan><tspan fill="#62e4eb">Wire</tspan></text>
+  <path d="M68 278H344" stroke="#64e5e9" stroke-width="3" stroke-linecap="round"/>
+  <path d="M68 278H138" stroke="#f05f67" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="351" cy="278" r="3.5" fill="#69e6eb" filter="url(#aura)"/>
+  <!-- Isometric relay shadow and base -->
+  <path d="m586 315 290-164 358 84-291 167z" fill="#02070b" opacity=".6"/>
+  <path d="m589 281 278-159 354 80-280 161z" fill="#1a2c38" stroke="#466170" stroke-width="1.4"/>
+  <path d="m589 281 352 82v20l-352-82z" fill="#0b141d" stroke="#304751"/>
+  <path d="m941 363 280-161v19L941 383z" fill="#111d27" stroke="#304751"/>
+  <path d="m615 278 251-143 306 70-252 145z" fill="url(#metal)" stroke="#6a8a98" stroke-width="1.5"/>
+  <!-- fine precision seams -->
+  <path d="m642 274 228-130 268 61-229 132zM663 277l207-118 236 54-208 119z" fill="none" stroke="#416170" stroke-width="1" opacity=".7"/>
+  <path d="m616 278 352 80M867 135l-1 27m306 43-34 19" class="thin"/>
+  <!-- clear inset panel -->
+  <path d="m691 260 181-103 203 46-182 105z" fill="url(#glass)" stroke="#6ddce3" stroke-width="1.5"/>
+  <path d="m701 258 171-97 186 42" fill="none" stroke="#91f5f2" stroke-width="1" opacity=".75"/>
+  <path d="m701 266 192-109m13 142 178-101" stroke="#84dfe5" stroke-width=".8" opacity=".28"/>
+  <!-- incoming fibre bundle from left -->
+  <path d="M554 177 618 177 723 218 800 218" class="wire" filter="url(#aura)"/>
+  <path d="M554 193 608 193 720 230 800 230" class="wire"/>
+  <path d="M554 209 598 209 715 242 800 242" class="wire"/>
+  <path d="M554 225 588 225 708 254 800 254" class="wire" opacity=".68"/>
+  <!-- conductive tracks inside panel -->
+  <path d="m800 218 66-37 59 13 37 21 37-21 57 13" class="wire"/>
+  <path d="m800 230 67-38 58 13 37 20 38-21 56 12" class="wire"/>
+  <path d="m800 242 67-38 58 13 37 20 38-21 56 12" class="wire"/>
+  <path d="m800 254 67-38 58 13 37 20 38-21 56 12" class="wire" opacity=".65"/>
+  <circle cx="866" cy="181" r="4" class="pin" filter="url(#aura)"/><circle cx="962" cy="215" r="4" class="pin" filter="url(#aura)"/>
+  <circle cx="1057" cy="207" r="4" class="pin" filter="url(#aura)"/>
+  <!-- floating precision posts / panel fasteners -->
+  <circle cx="704" cy="257" r="3" fill="#8daeb6"/><circle cx="874" cy="159" r="3" fill="#8daeb6"/>
+  <circle cx="1075" cy="203" r="3" fill="#8daeb6"/><circle cx="893" cy="308" r="3" fill="#8daeb6"/>
+  <!-- tiny red safety switch: isolated and precise -->
+  <path d="m936 234 18-11 24 6-18 11z" fill="#431e27" stroke="#e05a66" stroke-width="1"/>
+  <path d="m946 227 13 3-5 11-13-3z" fill="#ef6670" stroke="#ff9a9e" stroke-width="1"/>
+  <circle cx="950" cy="231" r="2" fill="#ffd4d4"/>
+  <!-- output: bright relay terminal -->
+  <path d="m1090 207 83 18 102-59" fill="none" stroke="#64e4eb" stroke-width="3.3" stroke-linecap="round" filter="url(#aura)"/>
+  <path d="m1090 218 78 18 104-60" fill="none" stroke="#8acaff" stroke-width="1.3" stroke-linecap="round"/>
+  <circle cx="1277" cy="176" r="6" fill="#d7ffff" filter="url(#aura)"/>
+  <!-- edge connector teeth and engraved engineering marks -->
+  <path d="m633 299 9 2v10l-9-2zm18 4 9 2v10l-9-2zm18 4 9 2v10l-9-2zm18 4 9 2v10l-9-2z" fill="#3b5967" stroke="#638592" stroke-width=".7"/>
+  <!-- ambient micro points, constrained to illustration -->
+  <circle cx="1267" cy="107" r="1.5" fill="#57dce4"/><circle cx="1304" cy="294" r="1.4" fill="#6db4de"/>
+  <circle cx="540" cy="295" r="1.5" fill="#58d9df"/><circle cx="1157" cy="105" r="1.2" fill="#3b7888"/>
+</svg>
