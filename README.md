@@ -150,7 +150,7 @@ An agent should return the proposed command, not a simulated vote. Only the user
 
 ## Offline tests
 
-From the repository root with Node.js 22.22.3:
+Use a supported, patched Linux release of Node.js with its bundled npm. To match CI, use `NODE_VERSION` from the [workflow](.github/workflows/ci.yml). From the repository root:
 
 ```sh
 node --check vetowire.js
@@ -158,6 +158,8 @@ node --test
 ```
 
 The tests use synthetic replies and temporary files, with no network, credentials or model calls. The local OpenCode integration was also checked with a loopback provider and stub CLIs on OpenCode 2.7.0. The default CLI adapters target Codex CLI 0.180.0 and `agy` 1.6.5.
+
+Separately, [CI](CONTRIBUTING.md#security-checks) checks the Node.js version used for tests, scans JavaScript and GitHub Actions with CodeQL, lints workflows and looks for committed secrets. It doesn't scan your installed OpenCode or reviewer CLIs.
 
 ## Contributing
 
