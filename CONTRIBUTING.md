@@ -18,18 +18,33 @@ the checkout; the shared `vetowire.js` must retain its provider placeholder.
 
 ## Check locally
 
-Run from the repository root with Node.js 22 on Linux:
+Use the Linux Node.js release pinned as `NODE_VERSION` in [CI](.github/workflows/ci.yml),
+including its bundled npm. Run from the repository root:
 
 ```sh
 node --check vetowire.js
 node --test
 ```
 
-With [Gitleaks](https://github.com/gitleaks/gitleaks) available, run
-`gitleaks dir --no-banner --redact .` before committing. For workflow changes,
-run `actionlint .github/workflows/ci.yml`. CI also checks the commit history for
-secrets. Dependabot checks the GitHub Action pins weekly. When changing the
-standalone Gitleaks version, verify and update its release checksum too.
+Run `gitleaks dir --no-banner --redact .` before committing. For workflow changes,
+run `actionlint` from the repository root.
+
+## Security checks
+
+Pull requests, pushes to `main` and weekly runs use the same [workflow](.github/workflows/ci.yml):
+
+- **Node.js security:** `node .github/scripts/check-node.mjs` checks the running
+  Node.js version against the [release schedule](https://github.com/nodejs/Release/blob/main/schedule.json)
+  and [core advisories](https://github.com/nodejs/security-wg/blob/main/vuln/core/index.json).
+  Unlike the offline tests, this needs network access. Missing data fails the check.
+  For an affected or unsupported release, update `NODE_VERSION` and rerun the tests.
+- **CodeQL:** the `security-extended` queries scan JavaScript and GitHub Actions
+  without running project scripts in the scanner job. Review alerts in GitHub's
+  Security tab. A successful upload doesn't mean there are no findings.
+- **Secrets and workflows:** [Gitleaks](https://github.com/gitleaks/gitleaks)
+  scans Git history and [actionlint](https://github.com/rhysd/actionlint) checks
+  workflow files. Verify each tool's release checksum when updating its version.
+  Dependabot checks the full commit pins for GitHub Actions weekly.
 
 ## Invariants to review
 

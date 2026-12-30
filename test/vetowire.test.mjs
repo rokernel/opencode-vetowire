@@ -71,7 +71,10 @@ test("only one valid APPROVE per configured reviewer can pass a vote", async () 
 test("ballots are bound to the current review and cannot hide a veto", () => {
   const raw = ballot("current")
   assert.equal(app.parseVote("```json\n" + raw + "\n```", "current").vote, "APPROVE")
-  for (const bad of [ballot("old"), raw + raw, raw.replace("{", '{"vote":"OBJECT",'),
+  const hiddenVeto = '{"vote":"OBJECT",' + raw.slice(1)
+  assert.equal(JSON.parse(hiddenVeto).vote, "APPROVE")
+  assert.throws(() => app.parseVote(hiddenVeto, "current"), /duplicate ballot fields/)
+  for (const bad of [ballot("old"), raw + raw,
     raw.replace('"objection":""', '"objection":"not ready"'), raw.replace("APPROVE", "UNSURE")]) {
     assert.throws(() => app.parseVote(bad, "current"))
   }
