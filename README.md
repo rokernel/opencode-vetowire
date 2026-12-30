@@ -11,6 +11,14 @@
 
 **VetoWire** is a Linux plugin for OpenCode v2. Ask several models for independent advice, or put one exact proposal to a unanimous vote. Each reviewer gets the same brief, once, without seeing the others' answers. A separate ChatGPT chair summarizes the result and never votes.
 
+## Why I built VetoWire
+
+I wanted a small OpenCode plugin that worked with the AI tools I already had. If I've installed a CLI and signed in, I shouldn't have to set up another service just to get a second opinion. VetoWire reuses your `codex` and `agy` sign-ins, and you can bring in other models through OpenCode.
+
+What I really want to see is where the models disagree. If two reviewers think a retry is safe and a third spots a way it could charge a customer twice, I want to hear that objection, not get a 2–1 “yes.” That's why each reviewer answers independently and a single objection blocks a formal vote.
+
+I also wanted to be able to audit the plugin before trusting it with code. Everything lives in [one JavaScript file](vetowire.js). You can see which files it reads, what it sends and who receives it. To [install it](#install), copy that file into OpenCode's plugins folder and set your model IDs. No build step or `npm install`.
+
 ## Try it
 
 After [installing](#install), start a fresh OpenCode session. Suppose a client occasionally times out. First, explore the trade-off:
