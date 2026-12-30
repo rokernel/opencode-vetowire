@@ -1,0 +1,11 @@
+# Local OpenCode state and machine-specific copies
+.opencode/
+/opencode.json
+/opencode.jsonc
+*.local.js
+
+# Local secrets, logs and dependencies
+.env
+.env.*
+*.log
+node_modules/

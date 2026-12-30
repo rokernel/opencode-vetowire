@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">VetoWire review and voting path</title>
+  <desc id="desc">One review brief fans out to the three default seats: Codex CLI, Qwen through OpenCode, and Gemini through agy. Optional seats include additional OpenCode models or agent roles and Claude Code CLI, off by default. Validated reviewer ballots are collected. A non-voting ChatGPT chair summarizes. Every configured reviewer must submit a valid approval for N/N AGREED; otherwise the result is NO CONSENSUS. Opinions never approve.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101d2a"/><stop offset="1" stop-color="#080e16"/></linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 9 5 1 9Z" fill="#49dce6"/></marker>
+    <style>
+      text{font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;fill:#f0f6f7}
+      .kicker{font-size:14px;font-weight:700;letter-spacing:2px;fill:#70dce4}
+      .label{font-size:17px;font-weight:700}.body{font-size:14px;fill:#b9c9ce}
+      .card{fill:#142331;stroke:#3c5d6c;stroke-width:1.4}.default{fill:#142632;stroke:#50d6df;stroke-width:1.5}
+      .flow{fill:none;stroke:#49dce6;stroke-width:2;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect width="1200" height="520" rx="22" fill="url(#bg)"/>
+  <path d="M30 82H1170M30 501H1170" stroke="#263c49" opacity=".75"/>
+  <text x="48" y="46" class="kicker">VETOWIRE  /  INDEPENDENT REVIEW</text>
+  <text x="48" y="73" class="body">One brief. Independent reviews. Unanimous votes.</text>
+
+  <!-- One request fans out to the default panel and optional seats. -->
+  <rect x="46" y="200" width="154" height="92" rx="14" class="card"/>
+  <path d="M67 222h35m-35 12h49m-49 12h40" stroke="#55d9e1" stroke-width="2" stroke-linecap="round"/>
+  <text x="67" y="276" class="label">Review brief</text>
+  <path d="M200 246H229M229 135V359" fill="none" stroke="#49dce6" stroke-width="1.8"/>
+  <path d="M229 135H255" class="flow"/>
+  <path d="M229 207H255" class="flow"/>
+  <path d="M229 279H255" class="flow"/>
+  <path d="M229 359H255" class="flow"/>
+  <text x="54" y="316" font-size="14" font-weight="650" fill="#9fb4bd">Same brief fans out</text>
+
+  <!-- Default seats -->
+  <rect x="255" y="104" width="212" height="62" rx="12" class="default"/>
+  <circle cx="280" cy="135" r="11" fill="none" stroke="#51dce4" stroke-width="2"/><path d="M275 135h10m-5-5v10" stroke="#51dce4" stroke-width="1.7"/>
+  <text x="302" y="132" class="label">Codex CLI</text><text x="302" y="152" class="body">default reviewer</text>
+  <rect x="255" y="176" width="212" height="62" rx="12" class="default"/>
+  <path d="M271 193h18v18h-18zM275 198h10m-10 5h10m-10 5h7" fill="none" stroke="#51dce4" stroke-width="1.7"/>
+  <text x="302" y="204" class="label">Qwen</text><text x="302" y="224" class="body">via OpenCode · default</text>
+  <rect x="255" y="248" width="212" height="62" rx="12" class="default"/>
+  <path d="M280 258 293 279 280 300 267 279Z" fill="none" stroke="#51dce4" stroke-width="1.7"/><circle cx="280" cy="279" r="3.5" fill="#51dce4"/>
+  <text x="302" y="276" class="label">Gemini</text><text x="302" y="296" class="body">via agy · default</text>
+  <!-- A real fourth lane, explicitly optional; more seats can be configured. -->
+  <rect x="255" y="328" width="212" height="62" rx="12" fill="#111e29" stroke="#79929a" stroke-width="1.3" stroke-dasharray="5 4"/>
+  <circle cx="280" cy="359" r="11" fill="none" stroke="#9eb6bd" stroke-width="1.7"/><path d="M274 359h12m-6-6v12" stroke="#9eb6bd" stroke-width="1.7"/>
+  <text x="302" y="356" class="label">OpenCode extras</text><text x="302" y="376" class="body">models / agent roles</text>
+  <text x="255" y="415" font-size="14" font-weight="650" fill="#b9c9ce">Claude Code CLI off by default</text>
+
+  <!-- Independent outputs converge, then one arrow enters validation. -->
+  <path d="M467 135H490M467 207H490M467 279H490M467 359H490M490 135V359M490 246H521" fill="none" stroke="#49dce6" stroke-width="1.8"/>
+  <path d="M490 246H521" class="flow"/>
+  <rect x="521" y="195" width="185" height="102" rx="14" class="card"/>
+  <path d="M544 224l7 7 14-16m-21 29h29" fill="none" stroke="#55d9e1" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="582" y="231" class="label">Validate</text>
+  <text x="544" y="270" class="body">ballots · IDs · status</text>
+  <path d="M706 246H742" class="flow"/>
+  <rect x="742" y="195" width="135" height="102" rx="14" class="card"/>
+  <path d="M765 221h30m-30 11h39m-39 11h33" stroke="#55d9e1" stroke-width="2" stroke-linecap="round"/>
+  <text x="765" y="273" class="label">Collect</text>
+  <path d="M877 246H911" class="flow"/>
+  <rect x="911" y="195" width="243" height="102" rx="14" fill="#19232d" stroke="#71828a" stroke-width="1.4"/>
+  <circle cx="940" cy="229" r="14" fill="none" stroke="#d2e4e5" stroke-width="1.7"/>
+  <path d="M931 231q9-14 18 0m-13 4h8" fill="none" stroke="#d2e4e5" stroke-width="1.5"/>
+  <text x="965" y="232" class="label">ChatGPT chair</text><text x="934" y="274" class="body">summarizes · never votes</text>
+
+  <!-- Outcomes -->
+  <rect x="46" y="445" width="1108" height="54" rx="12" fill="#101b25" stroke="#2b424e"/>
+  <circle cx="69" cy="472" r="4.5" fill="#4de0e5" filter="url(#glow)"/>
+  <text x="84" y="478" font-size="15" font-weight="700" fill="#61e3e9">All configured seats approve</text>
+  <text x="309" y="478" class="body">→</text><text x="335" y="478" font-size="15" font-weight="760">N/N AGREED</text>
+  <path d="M500 455v34" stroke="#344650"/>
+  <circle cx="524" cy="472" r="4.5" fill="#f06466"/>
+  <text x="539" y="478" font-size="15" font-weight="700" fill="#ff8b8b">Anything else</text>
+  <text x="665" y="478" class="body">→</text><text x="691" y="478" font-size="15" font-weight="760">NO CONSENSUS</text>
+  <text x="919" y="478" font-size="13" font-weight="650" fill="#a8bbc2">Opinions never approve</text>
+</svg>
